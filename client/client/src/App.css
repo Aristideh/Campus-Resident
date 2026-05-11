@@ -1,0 +1,8 @@
+/* Minimal CSS for the app */
+
+/* Ensure the body takes full height */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
